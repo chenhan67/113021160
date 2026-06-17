@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人網頁</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            background:#f4f4f4;
+            margin:0;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            max-width:600px;
+            margin:auto;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        button{
+            padding:10px 20px;
+            font-size:16px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>余承翰</h1>
+
+        <h2>自我介紹</h2>
+
+        <p>
+            我目前就讀大學資訊相關科系，
+            正在學習網頁設計、資料結構與演算法。
+        </p>
+
+        <h2>興趣</h2>
+
+        <ul style="list-style:none;">
+            <li>💻 程式設計</li>
+            <li>🎮 遊戲</li>
+            <li>📚 學習新技術</li>
+        </ul>
+
+        <h2>JavaScript功能展示</h2>
+
+        <button onclick="showMessage()">
+            點我
+        </button>
+
+        <p id="result"></p>
+    </div>
+
+    <script>
+        function showMessage(){
+            document.getElementById("result").innerHTML =
+            "歡迎來到我的個人網頁！目前時間：" +
+            new Date().toLocaleString();
+        }
+    </script>
+
+</body>
+</html>
